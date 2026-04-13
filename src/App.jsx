@@ -10,6 +10,7 @@ import D1 from '/I1.jpg'
 import D2 from '/D2.jpg'
 import D3 from '/D3.jpg'
 import { Card } from 'antd'
+import { Analytics } from '@vercel/analytics/react'
 
 
 function App() {
@@ -75,6 +76,7 @@ function App() {
       <div className="Footer">
         <p>© 2026 Tigre Blog. Samarth Jiwarajka.</p>
       </div>
+      <Analytics />
     </>
   )
 }
