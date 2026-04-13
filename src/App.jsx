@@ -17,7 +17,7 @@ function App() {
     <>
       <span className='x'>
         <p className='app'>
-          Le Tigre Royale de Bengale
+          Le Tigre Royale du Bengale
         </p>
       </span>
       <div style={{ backgroundImage: `url(${RBT})`, backgroundSize: 'cover', backgroundPosition: 'center', height: '300px', width: '99.5vw', marginLeft: '-17px', marginTop: '-20px' }}>
